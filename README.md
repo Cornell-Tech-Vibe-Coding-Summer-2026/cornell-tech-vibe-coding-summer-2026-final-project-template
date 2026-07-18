@@ -2,7 +2,8 @@
 
 This is your **team's shared repository** for the Final Project. Everyone on the team
 commits here, so the AI-interaction log and git history reflect the whole team's
-work.
+work. (Teammate not on the repo yet? Accept the assignment and join your team:
+[https://classroom.github.com/a/VTWqWkXg](https://classroom.github.com/a/VTWqWkXg))
 
 **📖 The Final Project brief lives on the course site:**
 [Final Project — Benefit Someone Outside the Class](https://vibe-coding-ethics.tech.cornell.edu/instructions.html?file=projects/final/instructions.md&title=Final%20Project)
