@@ -23,8 +23,17 @@ the process, not just the product.
 -->
 
 ## 📸 Showcase
-<!-- Screenshots, a GIF, or a short video walkthrough. This preserves the final product even if the live link breaks later. -->
-![Project screenshot](media/screenshot.png)
+<!--
+Screenshots, a GIF, or a short video walkthrough. This preserves the final product
+even if the live link breaks later.
+
+WHERE IMAGES GO: save them in `code_deliverable/media/`, then embed them with the
+relative path shown below. That exact path renders both on GitHub and on the course
+website — and because they sit in code_deliverable/, they ship with your hosted app.
+Reference each image where you DISCUSS it, not only in a dump here. Name files for
+what they show: `before-mobile.png`, `after-mobile.png`.
+-->
+![The main screen of our app](code_deliverable/media/screenshot.png)
 
 ## 🎯 The Vibe (Planning)
 <!-- What were you aiming for before you coded? The problem, the intended user, the feeling. Moodboards/sketches welcome. Why is this worth building? (Rubric: Good Vibes) -->
