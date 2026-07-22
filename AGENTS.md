@@ -14,13 +14,12 @@ This is the student work repository for **TECHIE 1121 — Ethical Vibe Coding**
 course is about *how* you build with AI — the process, the prompts, the ethical
 choices — at least as much as the final product.
 
-Each assignment lives in a dated folder and uses this structure:
+This is a **group project** — your team builds one app in this repo, using this flat structure:
 
 ```text
-weekN/M_DD/
-├── code_deliverable/    # the app you build (HTML/CSS/JS, or a framework app)
-├── log_deliverable/     # history.md — your AI interaction log (see below)
-└── vibe-report.md       # your reflection / documentation
+code_deliverable/    # the app your team builds (HTML/CSS/JS, or a framework app)
+log_deliverable/     # history.md — your team's AI interaction log (see below)
+project-report.md    # your team report + human-written reflection
 ```
 
 ## THE VIBE-TRACE RULE (required)
@@ -58,7 +57,8 @@ Do it every turn that touches a `code_deliverable/`, without being asked.
 ## Working style for this course
 
 - Prefer simple, readable, well-commented code — students must be able to explain it.
-- Keep each assignment self-contained inside its `weekN/M_DD/` folder.
-- Put all assets (images, fonts, models) inside `code_deliverable/` or reference them by URL.
-- Do not touch other students' or other assignments' folders.
-- Never invent citations, data, or statistics in a `vibe-report.md`; flag assumptions.
+- Keep all work inside this team repo; put assets inside `code_deliverable/` or reference them by URL.
+- **Document the iterations.** As the app evolves, capture versions, pathways explored, and ideas dropped in the report's process section — a project that visibly iterated reads far stronger.
+- **If the build has multiple parts** in separate `code_deliverable/` subfolders (a prototype, an alternate version), **link each from `project-report.md`** — you're building one final thing, so link them from the report rather than a separate overview page.
+- **The report is the team's own.** Write into `project-report.md`, but the ethical reflection must be human-written (AI may check grammar only).
+- Never invent citations, data, or statistics in `project-report.md`; flag assumptions.

@@ -40,6 +40,8 @@ logging as the conversation grows; if you realize you skipped a turn, add it now
 > If asked to "log that to history.md," re-read this rule and append the missing entries.
 
 ## Working style
-- Simple, readable, well-commented code the student can explain.
-- Keep each assignment inside its own `weekN/M_DD/` folder; assets go in `code_deliverable/`.
-- Never invent citations or data in a `vibe-report.md`.
+- Simple, readable, well-commented code the team can explain.
+- One team app in this repo; assets go in `code_deliverable/`.
+- Document iterations in the report; if the build has multiple `code_deliverable/` subfolders, link them from `project-report.md` (not a separate overview).
+- Write the report into `project-report.md`; the ethical reflection is the team's own writing (grammar help only).
+- Never invent citations or data in `project-report.md`.
