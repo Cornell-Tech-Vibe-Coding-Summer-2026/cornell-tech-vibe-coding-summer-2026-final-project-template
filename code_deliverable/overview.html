@@ -45,6 +45,11 @@
         .cta { display: inline-flex; align-items: center; gap: 8px; background: var(--neon); color: var(--ink); font-weight: 700; font-size: 0.95rem; padding: 11px 20px; border-radius: 10px; }
         .cta:hover { background: #6bff8f; }
         .section-label { font-family: 'JetBrains Mono', monospace; color: var(--neon); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.82rem; margin: 46px 0 14px; }
+        .members { color: rgba(255,255,255,0.78); font-size: 1rem; margin: -6px 0 20px; }
+        .members b { color: #fff; }
+        .fill-note { margin: 22px 0 8px; padding: 14px 16px; border-radius: 12px; border: 1px dashed rgba(0,255,65,0.45); background: rgba(0,255,65,0.05); color: rgba(255,255,255,0.82); font-size: 0.92rem; line-height: 1.55; }
+        .fill-note b { color: var(--neon); }
+        .fill-note code { background: rgba(255,255,255,0.08); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
         .grade-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
         .grade-cell { background: rgba(255,255,255,0.03); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; }
         .grade-cell .n { font-family: 'JetBrains Mono', monospace; color: var(--neon); font-size: 0.72rem; font-weight: 600; }
@@ -91,9 +96,11 @@
         <div class="chips">
             <span class="chip">[ value ]</span>
             <span class="chip ghost">[ who it's for ]</span>
-            <span class="chip ghost">Team: [ names ]</span>
         </div>
+        <p class="members">👥 <b>[ Member One · Member Two · Member Three ]</b></p>
         <a class="cta" href="index.html">▶ Launch the app</a>
+
+        <div class="fill-note"><b>Before you present, fill this page in.</b> Replace every <code>[ … ]</code> and every <code>#</code> link with your real content and links, put your teammates' names above, and drop screenshots into a <code>media/</code> folder. <b>Then open every link in a new tab and confirm it works</b> — this page is your one-stop showcase, so a grader (or anyone) should reach every deliverable from here. <i>Delete this note once the page is filled.</i></div>
 
         <!-- GRADING (informational) -->
         <div class="section-label">Graded across four checkpoints — the summary is the grade</div>
