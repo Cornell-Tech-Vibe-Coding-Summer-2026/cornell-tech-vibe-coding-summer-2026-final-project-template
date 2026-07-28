@@ -3,7 +3,7 @@
 **Team:** [Names] · **Live link:** [ ] · **Value:** [carried from your planning report]
 
 <!--
-Report 2 of 2. Fill this in Thursday as you build, test, and pitch. It pairs with
+Report 2 of 2. Fill this in Thursday as you build and pitch. It pairs with
 your planning-report.md. The ethical reflection and each individual reflection MUST be
 written by students — AI may help with grammar only. Graded against ../rubric.md (25%).
 -->
@@ -20,10 +20,11 @@ written by students — AI may help with grammar only. Graded against ../rubric.
 <!-- Drop 2–4 screenshots of the working app. -->
 [ ]
 
-## 4. Quick user test → the change we made
-- **Testers (1–2, who):** [ ] · **Method (from Mon/Tue):** [think-aloud / task / short survey / …]
-- **What we saw them DO:** [ ]
-- **The one change we made on the evidence:** [ ] — [commit link]
+## 4. What our testing showed → the change we made
+*(Evidence from your Monday usability test + Tuesday value verification — no new Thursday test needed.)*
+- **What we tested & how (Mon usability / Tue verification):** [ ]
+- **What we saw users DO / what the verification showed:** [ ]
+- **The change we made on the evidence:** [ ] — [commit link]
 
 ## 5. The value, verified
 - **Behavior / understanding / affect evidence:** [what shows the value is actually embedded]
