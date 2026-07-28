@@ -11,6 +11,7 @@ work. (Teammate not on the repo yet? Accept the assignment and join your team:
 ## Structure
 
 ```text
+index.html            # your PROJECT SHOWCASE — the one link you submit (fill it in)
 code_deliverable/     # your hosted app source goes here
 log_deliverable/      # history.md — AI interaction log (Vibe-Trace, automatic)
 project-report.md     # your team report — fill in the provided template
