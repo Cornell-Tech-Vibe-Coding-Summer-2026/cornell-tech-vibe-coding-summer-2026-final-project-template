@@ -16,11 +16,13 @@ Reflections in the final project are human-written; AI may help with grammar onl
 - **Who, specifically:** [not "students" — name the person/community and their situation]
 - **How we reached them / how we can realistically stand in for them:** [ ]
 
-## 3. Need elicitation
-- **Interview / conversation:** [who, when, how]
-- **Persona:** [name · situation · goal · frustration · context]
-- **The need, in their words:** "[quote or close paraphrase]"
-- **Evidence it's a real problem:** [what you saw or heard]
+## 3. Persona + need elicitation (interview your persona as an AI chatbot)
+- **Persona (link):** [Figma persona template or a Google Slides deck] — name · situation · goal · frustration · context
+- **Where they MEET or LOSE our value in their day:** [ ]
+- **AI persona chatbot — setup prompt:** [paste the exact prompt you used to make Claude/ChatGPT role-play this persona, in rich detail]
+- **The interview (transcript):** [paste your short Q&A with the persona chatbot — ask about its problem, not your idea]
+- **The need, in its words:** "[quote from the interview]"
+- **Honest read:** [where might the chatbot be flattering us / handing our own assumptions back? treat it as a hypothesis, not proof]
 
 ## 4. Operationalize the value
 - **If our solution embeds [value], then the user will…**
@@ -29,14 +31,15 @@ Reflections in the final project are human-written; AI may help with grammar onl
   - **Affect:** [feel ___]
 - **Who could be excluded, misled, or harmed:** [ ]
 
-## 5. Storyboard (4–8 frames)
-<!-- Embed a photo of your hand-drawn frames or link AI-assisted ones. One line per frame. -->
-- **Frame 1 — the user:** [ ]
-- **Frame 2 — the problem:** [ ]
-- **Frame 3 — your thing enters:** [ ]
-- **Frame 4 — what changes:** [ ]
-- *(add frames as needed)*
-- **Storyboard image/link:** [ ]
+## 5. Storyboard — rough (each member), then refined (team)
+<!-- Rough storyboards DIVERGE (ideate, one per person); the refined one CONVERGES (communicate the idea).
+     Use the Figma storyboard template or Google Slides; link them or embed photos. 4–8 frames each. -->
+- **Rough storyboards — one per member:**
+  - [ member name ] — [ link / photo ]
+  - [ member name ] — [ link / photo ]
+  - [ member name ] — [ link / photo ]
+- **Refined team storyboard (link):** [the one clean storyboard that communicates the idea — your Thursday build plan + pitch skeleton]
+- **The value in the frames:** [where each frame shows the value supported / defended / repaired]
 
 ## 6. Scope for Thursday
 - **The smallest real thing we can ship AND demo:** one complete action — [ ]
