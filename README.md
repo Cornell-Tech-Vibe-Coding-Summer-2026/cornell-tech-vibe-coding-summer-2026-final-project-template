@@ -15,7 +15,6 @@ index.html            # your PROJECT SHOWCASE — the one link you submit (fill 
 code_deliverable/     # your hosted app source goes here
 log_deliverable/      # history.md — AI interaction log (Vibe-Trace, automatic)
 project-report.md     # your team report — fill in the provided template
-user-test.md          # the full user-testing writeup (Week 3 Mon + Tue)
 presentation/         # slides + demo video for Thu, Jul 30
 deadline.json         # due date
 ```
@@ -46,7 +45,7 @@ deadline.json         # due date
 
 `project-report.md` is pre-seeded with the template. It requires:
 - your team roster (every member's name + GitHub handle),
-- the **full user-testing writeup** in `user-test.md` (usability round Mon 7/27, values round Tue 7/28), summarized in the report,
+- your **testing evidence** — the Monday usability test + Tuesday value verification — summarized in the report (no separate `user-test.md` or Thursday test is required),
 - your **presentation materials** in `presentation/` (slides + a short demo video as backup),
 - the team ethical reflection (**human-written**),
 - an **individual reflection from every member** on collaborating with human
