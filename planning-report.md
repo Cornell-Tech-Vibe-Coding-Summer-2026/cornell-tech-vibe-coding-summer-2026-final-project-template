@@ -8,9 +8,13 @@ build plan for Thursday — the sharper this is, the faster Thursday goes.
 Reflections in the final project are human-written; AI may help with grammar only.
 -->
 
-## 1. The value (locked in the first 30 minutes)
+## 1. The value (fixed) — the project can be new
+Your **value is fixed** (carried from Project 2). The project is **not**: the final can continue your
+Project 2 idea, **or be a brand-new idea for the same value** — your call. Either way, bring the useful
+learnings from Tuesday's verification.
 - **Value:** [ ] · **Mode:** ☐ support ☐ defend ☐ repair
 - **Why this value, for this team:** [ ]
+- **Continuing Project 2, or a new idea for the value?** [ ]
 
 ## 2. The beneficiary (someone outside the class)
 - **Who, specifically:** [not "students" — name the person/community and their situation]
