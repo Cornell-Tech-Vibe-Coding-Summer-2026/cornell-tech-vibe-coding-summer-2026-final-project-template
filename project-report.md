@@ -20,19 +20,20 @@ written by students — AI may help with grammar only. Graded against ../rubric.
 <!-- Drop 2–4 screenshots of the working app. -->
 [ ]
 
-## 4. What our testing showed → the change we made
-*(Evidence from your Monday usability test + Tuesday value verification — no new Thursday test needed.)*
-- **What we tested & how (Mon usability / Tue verification):** [ ]
-- **What we saw users DO / what the verification showed:** [ ]
-- **The change we made on the evidence:** [ ] — [commit link]
+## 4. What we learned from testing → how it shaped this design
+*(Evidence from your Monday usability test + Tuesday value verification. No new Thursday test needed — and
+since the final can be a new idea for the same value, this is about the learnings you carried in.)*
+- **What we tested & learned (Mon usability / Tue verification):** [ ]
+- **What it told us about the value** (what users DO / what the verification showed): [ ]
+- **How it shaped this design** (a change to Project 2, or a decision in a new idea): [ ] — [commit link if it was a change]
 
 ## 5. The value, verified
 - **Behavior / understanding / affect evidence:** [what shows the value is actually embedded]
 - **Who it serves well, and who it excludes or nudges:** [ ]
 
 ## 6. Pitch video / showcase
-- **Link (also in `presentation/`):** [ ]
-- **Tool used:** ☐ SORA ☐ Google Veo ☐ Runway ☐ screen recording ☐ other: [ ]
+- **Link (also in `presentation/`, and embedded in your slides):** [ ]
+- **Style (any that feels authentic — needn't be AI):** ☐ screen recording ☐ acted / skit ☐ animated ☐ AI video (Veo / Runway / Kling / Pika) ☐ other: [ ]
 
 ## 7. Afterlife
 - **Who keeps using or maintaining this after the course, and how:** [ ]
@@ -41,7 +42,12 @@ written by students — AI may help with grammar only. Graded against ../rubric.
 [What value did you operationalize, what tension or tradeoff did you hit, and how did you resolve it? Who could this still harm?]
 
 ## 9. Individual reflections *(each member, human-written)*
-- **[Name]:** [what you contributed, what you learned, where AI helped and where you overrode it]
+<!-- A few sentences each — this is graded and must be your own words. Consider:
+     • What did this vibe-coding project teach you — about building with AI, about your value, about teamwork?
+     • What surprised you, or what was harder / easier than you expected?
+     • Where did AI help, and where did you override it (and why)?
+     • What would you do differently next time? -->
+- **[Name]:** [what you contributed · what this project taught you · where AI helped and where you overrode it · what you'd do differently]
 - **[Name]:** [ ]
 - **[Name]:** [ ]
 
