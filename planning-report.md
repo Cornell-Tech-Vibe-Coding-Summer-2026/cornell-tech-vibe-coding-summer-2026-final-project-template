@@ -8,6 +8,8 @@ build plan for Thursday — the sharper this is, the faster Thursday goes.
 Reflections in the final project are human-written; AI may help with grammar only.
 -->
 
+> Today's arc is **value-centered design thinking**: **Empathize** (persona + interview) → **Define** (operationalize) → **Ideate** (storyboard). Fill this together, then start building.
+
 ## 1. The value (fixed) — the project can be new
 Your **value is fixed** (carried from Project 2). The project is **not**: the final can continue your
 Project 2 idea, **or be a brand-new idea for the same value** — your call. Either way, bring the useful
@@ -23,16 +25,22 @@ learnings from Tuesday's verification.
 ## 3. Persona + need elicitation (interview your persona as an AI chatbot)
 - **Persona (link):** [Figma persona template or a Google Slides deck] — name · situation · goal · frustration · context
 - **Where they MEET or LOSE our value in their day:** [ ]
-- **AI persona chatbot — setup prompt:** [paste the exact prompt you used to make Claude/ChatGPT role-play this persona, in rich detail]
-- **The interview (transcript):** [paste your short Q&A with the persona chatbot — ask about its problem, not your idea]
+- **AI persona chatbot — setup prompt:** [paste the exact prompt. Good structure: **[PERSONA PROFILE]** (name, role, goals, main pain point, comms style) + **[RULES OF ENGAGEMENT]** (stay in character; be realistic — users complain about problems, they don't design solutions; keep answers short; hesitate; admit what it doesn't know)]
+- **The interview (transcript):** [paste your short Q&A — ask about its problem, not your idea; probe with "why?" / "what do you mean by that?"]
 - **The need, in its words:** "[quote from the interview]"
+- **Pain points we uncovered (around our value):** [ ]
+- **Refined persona:** [what we updated in the persona *after* the interview — treat these as validated insights, not assumptions]
 - **Honest read:** [where might the chatbot be flattering us / handing our own assumptions back? treat it as a hypothesis, not proof]
 
-## 4. Operationalize the value
+## 4. Operationalize the value → the value tree
 - **If our solution embeds [value], then the user will…**
   - **Behavior:** [do ___]
   - **Understanding:** [understand ___]
   - **Affect:** [feel ___]
+- **Value tree — break it down to what you'll build:** value → norms → requirements → features → **first prompts**
+  - **Norms / requirements:** [ ]
+  - **Features:** [ ]
+  - **First prompts we'll run Thursday:** [ ]  ← the bottom of the tree IS your build plan
 - **Who could be excluded, misled, or harmed:** [ ]
 
 ## 5. Storyboard — rough (each member), then refined (team)
